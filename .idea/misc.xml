@@ -4,9 +4,11 @@
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
-        <option value="$PROJECT_DIR$/pom.xml" />
         <option value="$PROJECT_DIR$/fibonacci-client/pom.xml" />
         <option value="$PROJECT_DIR$/fibonacci-service/pom.xml" />
+        <option value="$PROJECT_DIR$/prime-client/pom.xml" />
+        <option value="$PROJECT_DIR$/prime-service/pom.xml" />
+        <option value="$PROJECT_DIR$/pom.xml" />
       </list>
     </option>
   </component>
